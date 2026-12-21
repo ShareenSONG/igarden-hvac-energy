@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/entry.css
+!/unlock.js
+!/pack.mjs
+!/desk.bin
