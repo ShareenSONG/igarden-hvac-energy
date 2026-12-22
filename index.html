@@ -8,14 +8,34 @@
 <title>iGarden暖通新能源事业部客户开发工作台</title>
 <link rel="stylesheet" href="./entry.css">
 <script defer src="./unlock.js"></script>
+
+<style>
+section{max-width:515px;padding:clamp(23px,4vw,38px);border-radius:18px}
+main{background:radial-gradient(ellipse at 30% 32%,#e6f3efaa,transparent 60%),#f2f6f7;padding:30px 17px}
+.heading{display:flex;align-items:center;gap:15px;margin-bottom:12px}.key{width:46px;height:46px;border-radius:13px;flex:none}.key svg{width:23px}h1{margin:0;font-size:26px;letter-spacing:.1px}
+.lead{margin:0 0 22px;color:#255260;font-size:15px;font-weight:500}
+.usage{margin:0 0 22px;padding:15px 17px;background:#f1f8f7;border:1px solid #deede9;border-radius:11px;display:grid;gap:10px}
+.usage div{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#385663;line-height:1.65}
+.usage strong{color:#036456;flex:none;font-size:13px}
+.usage svg{flex:none;width:17px;height:17px;stroke:#086f61;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+footer{padding-top:14px;margin-top:20px;font-size:12px}
+#unlock span{margin-left:8px}
+@media(max-width:520px){header{font-size:20px;padding:12px 16px;gap:7px}header span{font-size:13px;padding-left:10px;margin-left:3px}header svg{width:29px}main{min-height:calc(100svh - 60px);padding:18px 12px}section{padding:23px 19px}.usage{padding:13px 12px}.usage div{gap:7px}h1{font-size:22px}.lead{font-size:14px;margin-bottom:16px}.usage{margin-bottom:18px}.key{width:40px;height:40px}.heading{gap:11px}}
+@media(max-width:365px){.usage svg{display:none}header{font-size:18px}header span{font-size:12px}h1{font-size:20px}.usage div{gap:7px}.usage div,.usage strong{font-size:12px}}
+</style>
 </head>
 <body>
 <header><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none"><path d="M2 11 18 2l16 9-16 9Z" fill="#7ee1c2"/><path d="m2 16 16 9 16-9v5l-16 9-16-9Z" fill="#fff"/><path d="m2 25 16 9 16-9" stroke="#69a7b4" stroke-width="2"/></svg> iGarden <span>暖通新能源事业部</span></header>
 <main>
 <section>
-<div class="key"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0110 0v3m-5 5v2"/></svg></div>
-<h1>客户开发工作台</h1>
-<p>查找客户、比较集团各国决策权，核对产品和关键人。</p>
+<div class="heading"><div class="key"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0110 0v3m-5 5v2"/></svg></div>
+<h1>客户开发工作台</h1></div>
+<p class="lead">客户开发前的检索、查重、认领及风险提醒平台</p>
+<div class="usage">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg><strong>检索查重</strong><span>按公司名、域名或联系方式跨市场查重。</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 4 3m1-5 2 2 4-5"/></svg><strong>认领登记</strong><span>销售提交回报表，管理员每月统一更新。团队只读，月内变动请查公司 CRM。</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z M12 7v5m0 4v.1"/></svg><strong>风险提醒</strong><span>联系前核对负责人、集团保护和勿联系标记。</span></div>
+</div>
 <form id="form" autocomplete="off">
 <label for="pass">团队访问口令</label>
 <input id="pass" type="password" autocapitalize="off" autocomplete="off" spellcheck="false" required placeholder="请输入访问口令">
@@ -23,7 +43,7 @@
 <p role="status" id="error"></p>
 </form>
 <noscript>请允许浏览器运行 JavaScript 以解锁资料。</noscript>
-<footer>仅供授权人员检索。口令在本机使用，刷新或关闭页面后需重新输入。团队可查看管理员发布的跟进摘要，详细记录请查公司 CRM。</footer>
+<footer>仅供授权团队使用。口令在本机解锁资料，刷新或关闭后需重新输入。</footer>
 </section>
 </main>
 </body>
